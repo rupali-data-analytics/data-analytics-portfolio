@@ -25,5 +25,5 @@ real-world business problems.
 - AI Data Analyst Assistant (Coming soon)
 
 ### Currently Learning
-Advanced SQL, Python, Power BI and AI Analytics.
+Advanced SQL, Python, Power BI and AI Analytics. Machine learning
 
